@@ -23,15 +23,6 @@ A SillyTavern extension that lets you quickly set `reasoning_effort` for OpenAI-
 
 3. The extension will appear in the Extensions menu (puzzle icon in the top bar).
 
-### Git Installation
-
-```bash
-cd public/scripts/extensions/third-party/
-git clone https://github.com/niclas/ST-ReasoningHelper.git
-```
-
-Then restart SillyTavern.
-
 ## Usage
 
 ### Setting reasoning effort for the next request
