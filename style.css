@@ -1,0 +1,87 @@
+/* Reasoning Effort Helper - Styles */
+
+/* Popup content */
+.reasoning-helper-popup {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 8px 0;
+}
+
+.rh-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.rh-section h4 {
+    margin: 0;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+.rh-hint {
+    margin: 0;
+    font-size: 0.85em;
+    opacity: 0.7;
+}
+
+.rh-options {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    transition: opacity 0.15s ease;
+}
+
+.rh-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.rh-option:hover {
+    background-color: var(--black30a, rgba(0, 0, 0, 0.1));
+}
+
+.rh-option input[type="radio"] {
+    margin: 0;
+    cursor: pointer;
+}
+
+.rh-label {
+    font-weight: 500;
+    min-width: 60px;
+}
+
+.rh-desc {
+    font-size: 0.85em;
+    opacity: 0.6;
+}
+
+.rh-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 4px 0;
+}
+
+.rh-toggle input[type="checkbox"] {
+    margin: 0;
+    cursor: pointer;
+}
+
+/* Input button states */
+.rh-active-one-shot {
+    color: var(--smart-theme-color, #e8a33d) !important;
+    text-shadow: 0 0 8px currentColor;
+}
+
+.rh-active-persistent {
+    color: var(--smart-theme-color, #4ade80) !important;
+    text-shadow: 0 0 8px currentColor;
+}
